@@ -4,12 +4,12 @@ declare module "arena/season_4/pain_and_gain/advanced/constants" {
         EFF_DAMAGE_TAKEN_MODIFIER,
         EFF_FATIGUE_MODIFIER,
         EFF_HEAL_MODIFIER,
+        EFF_HITS_LOSS,
         EFF_RANGED_ATTACK_MODIFIER
     } from "game/constants";
 
     export const TICKS_LIMIT = 5000;
     export const MAX_SCORE_PER_TICK = 43;
-    export const EFF_HITS_LOSS = 'hits_loss';
     export type ScoreFlagEffectType =
         typeof EFF_ATTACK_MODIFIER |
         typeof EFF_DAMAGE_TAKEN_MODIFIER |

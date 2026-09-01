@@ -114,4 +114,5 @@ declare module "game/constants" {
     export const EFF_HEAL_MODIFIER = 'eff_heal_modifier';
     export const EFF_DAMAGE_TAKEN_MODIFIER = 'eff_damage_taken_modifier';
     export const EFF_FATIGUE_MODIFIER = 'eff_fatigue_modifier';
+    export const EFF_HITS_LOSS = 'eff_hits_loss';
 }
