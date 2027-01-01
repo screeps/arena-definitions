@@ -61,7 +61,7 @@ declare module "game/constants" {
     export const TOWER_POWER_HEAL = 600;
     export const TOWER_POWER_REPAIR = 200;
     export const TOWER_OPTIMAL_RANGE = 1;
-    export const TOWER_FALLOFF_RANGE = 20;
+    export const TOWER_FALLOFF_RANGE = 21;
     export const TOWER_FALLOFF = 1;
     export const TOWER_COOLDOWN = 10;
 
@@ -102,6 +102,7 @@ declare module "game/constants" {
 
     export const SPAWN_ENERGY_CAPACITY = 1000;
     export const SPAWN_HITS = 3000;
+    export const SPAWN_RANGE = 20;
 
     export const EFF_CONSTRUCTION_BOOST = 'eff_construction_boost';
     export const EFF_HEAL_BOOST = 'eff_heal_boost';
